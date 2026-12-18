@@ -15,6 +15,7 @@ If you are interested in semi-supervised learning, image segmentation, model pru
 - **Perceptron Model**: Medical image segmentation, Semi-supervised Learning, Semantic Segmentation
 
 ## News
+- **[Dec. 2026]** Our paper "Flow-Q: Flow Consistency for Post-Training Quantization of Vision Transformers" is accepted to **ICLR 2027**!
 - **[Oct. 2026]** I have been awarded the **National Scholarship for Doctoral Students**!
 - **[Oct. 2026]** I am honored to have been selected for the **PhD Student Special Program of the Young Talent Support Project** sponsored by the China Association for Science and Technology!
 - **[Jun. 2026]** I interned at the **Imaging Planning and Advanced Research Department** at **vivo**!
