@@ -3,7 +3,7 @@ main:
     authors: "<strong>Jianjian Yin*</strong>, Liulei Li, Junzhu Mao, Kanzhi Wu, Yazhou Yao†, Wenguan Wang"
     conference_short: "ICLR"
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
-    pdf: "https://arxiv.org/abs/2608.28205"
+    pdf: "https://openreview.net/forum?id=ZuNamQK6PF&referrer=%5Bthe%20profile%20of%20Jianjian%20Yin%5D(%2Fprofile%3Fid%3D~Jianjian_Yin3)"
     code: "https://github.com/NUST-Machine-Intelligence-Laboratory/Cut-ViT"
     bibtex: "https://scholar.googleusercontent.com/scholar.bib?q=info:PEqTZf486WwJ:scholar.google.com/&output=citation&scisdr=CoZ01atmENnFqTibAA4:AIL1Nv4AAAAAau2dGA7Xt33YQwCd0OaPcRQCWHI&scisig=AIL1Nv4AAAAAau2dGAvxeKiu4JpAeQJP3s6zg_Y&scisf=4&ct=citation&cd=-1&hl=zh-CN"
     image: "./assets/img/ICLR.png"
